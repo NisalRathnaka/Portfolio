@@ -242,9 +242,11 @@ align-items: center;
   }
 }
 .cards {
-  display: flex;
+display: flex;
   flex-wrap: wrap;
-  justify-content: center;  /* ✅ This centers the cards horizontally */
+  justify-content: center; /* Centers cards horizontally */
+  align-items: flex-start; /* Keeps rows aligned at the top */
+  width: 100%; /* ✅ This centers the cards horizontally */
   gap: 2rem;
   margin-top: 2rem;
   padding-top: 1rem;
@@ -325,7 +327,7 @@ footer {
   color: #8b949e;
 }
 
- footer p{
+ footer p{}
   text-align: center;
 }
 
