@@ -15,10 +15,10 @@
     <div class="container">
       <h1 class="Name">Nisal Rathnaka</h1>
       <nav class="links">
-        <a href="index.html" class="active">Home</a>
+        <a href="index.html" >Home</a>
         <a href="#about">About</a>
         <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="active">Contact</a>
       </nav>
     </div>
   </header>
@@ -30,17 +30,18 @@
        <p class="contact-description">
       Have a project or question? Feel free to reach out to me using the form below. I'll get back to you as soon as possible.
        </p>
-      <form class="contact-form">
+      <form id="contactForm" class="contact-form">
         <input type="text" name="name" placeholder="Your Name" required />
         <input type="email" name="email" placeholder="Your Email" required />
         <input type="text" name="subject" placeholder="Subject" required />
         <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
         <button type="submit" class="btn primary">Send Message</button>
+        <p id="formMessage" class="formMessage"></p>
       </form>
     </div>
   </section>
    <footer>
-    <div class="container">
+    
       <p>&copy; 2025 Nisal Rathnaka.</p>
     </div>
     </main>

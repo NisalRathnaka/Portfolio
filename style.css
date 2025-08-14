@@ -1,4 +1,4 @@
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -222,15 +222,11 @@ align-items: center;
   font-weight: 600;
   cursor: pointer;
 }
+
 .contact-form button:hover {
   background-color: #4097ef;
 }
 
-/* Footer */
-footer {
-  margin-top: 3rem; /* or more */
-  padding-top: 1.5rem;
-}
 
 
 /* Responsive */
@@ -322,13 +318,16 @@ footer {
 }
 footer {
   border-top: 1px solid #30363d;
-  margin-top: 2rem;
+  margin-top: 250px;
   padding: 1rem;
   text-align: center;
   background-color: #0d1117;
   color: #8b949e;
 }
 
+ footer p{
+  text-align: center;
+}
 
 
 
